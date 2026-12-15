@@ -7,7 +7,7 @@ public class PalindromKontrol {
 		tmp=input; //İNPUTUN KOPYASI
 		while(tmp!=0) {
 			kalan=tmp%10; // SON BASAMAĞI VERİR
-			tersSayi=tersSayi*10+kalan;
+			tersSayi=tersSayi*10+kalan; // 
 			tmp/=10;
 		}
 		return input==tersSayi;
