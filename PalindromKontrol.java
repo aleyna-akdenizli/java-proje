@@ -6,8 +6,8 @@ public class PalindromKontrol {
 		int tmp,tersSayi=0,kalan; // tmp :OLUŞTURULAN GEÇİCİ KOPYA , tersSayi:SAYININ TERSİ , kalan:HER SAYININ SON BASAMAĞINI TUTAR
 		tmp=input; //İNPUTUN KOPYASI
 		while(tmp!=0) {
-			kalan=tmp%10; // SON BASAMAĞI VERİR
-			tersSayi=tersSayi*10+kalan; // 
+			kalan=tmp%10; 
+			tersSayi=tersSayi*10+kalan;  
 			tmp/=10;
 		}
 		return input==tersSayi;
